@@ -6,7 +6,7 @@ public:
         dfs(graph, path);
         return ans;
     }
-    void dfs(vector<vector<int>>& graph, vector<int> path){
+    void dfs(vector<vector<int>>& graph, vector<int>& path){
         int n = path.back();
         if (n == graph.size() - 1){
             ans.push_back(path);
